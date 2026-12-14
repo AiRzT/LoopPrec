@@ -1,0 +1,613 @@
+{
+  "comsol_version": "6.4.0.293",
+  "batch_elapsed_s": 176,
+  "batch_processors": 8,
+  "timing_definition": "solve_s includes study assembly and solution; mesh and export timed separately",
+  "norms": "Unweighted sample Euclidean norms, finer denominator; complex phasors and concatenated components/frames.",
+  "gci_definition": "Fractions. h proportional to N_tet^(-1/3), safety factor 1.25. Nominal p=1. Observed norm fit requires positive order and positive difference alignment.",
+  "units": {
+    "q": "p/P0",
+    "displacement": "(G0/P0)*displacement [m]",
+    "F": "pressure resultant [N]",
+    "min_g": "min(G_eff/G0)",
+    "dz": "equivalent spring deflection [m]"
+  },
+  "inputs_sha256": {
+    "COMSOL_SPEC.md": "633df1d8ed78bc1181392d3cf58bb3685b8a528f51c02eeca3299e063ddd8c1c",
+    "cases_manifest.json": "76936902d82d1b605ad34d24a24977710f101b4e6b10ae95f5e5164450a78aac",
+    "eval_grid.npz": "0fd794516399ea19f05a1e6ece5723b40db02dc14b1aee15ea26486a77c2da15",
+    "sun2019_test10_sensors.csv": "90e5d396910d5f8dea9f09e2d1ff143989fa358a10446e32e106143b5b5eac26",
+    "log10k_sun2019.txt": "55458511c0f9cc89212c9cb20cacc355be558917eaf7b15fb4ee7186e961d23a",
+    "log10k_trench_id.txt": "209ce5b80093cdff63205417158764e4bb26105f7bd716c99b64e91dde5e75a0",
+    "log10k_trench_ood.txt": "a4ec28c64d05bd307eb2dc146d7d8d0c0a75de161237ba2d971a8a8a1288a51b",
+    "log10k_sumer_time.txt": "d423e9176ff2c9e805b2f58deb286f35f0e4c6640e310199d24a5a6d166dec9a"
+  },
+  "experiment": {
+    "source": "sun2019_test10_sensors.csv",
+    "angles_deg": [
+      0.544782,
+      45.10791,
+      89.954775,
+      134.854602,
+      179.610277,
+      224.319494,
+      270.133222,
+      314.900562
+    ],
+    "measured": [
+      0.40947257,
+      0.67426111,
+      0.76792834,
+      0.73504175,
+      0.45222455,
+      0.24400158,
+      0.19626059,
+      0.24249086
+    ]
+  },
+  "cases": {
+    "Sun2019_Test10": {
+      "tiers": {
+        "coarse": {
+          "tetrahedra": 15964,
+          "dofs": 34008,
+          "stored_solution_size": 34009,
+          "min_element_quality": 0.2389,
+          "mesh_s": 0.415417,
+          "solve_s": 2.909901,
+          "evaluate_and_export_s": 0.165453,
+          "pipe_trace_max_m": 0.0,
+          "darcy_checks": {
+            "gravity_conversion_m_s2": 9.81,
+            "mobility_relative_l1_error": 1.9461591e-16,
+            "storage_relative_l1_error": 0.0,
+            "normalized_weak_mass_residual": 1.8076995e-16
+          },
+          "boundary_checks": {
+            "bottom_abs_m": 4.246776938686023e-22,
+            "x_roller_normal_abs_m": 1.8915596331389963e-22,
+            "y_roller_normal_abs_m": 3.294402929350922e-23,
+            "mudline_max_abs_q_error": 0.0001669156087103971
+          },
+          "sensor_relative_l2": 0.06802957559416933,
+          "predicted_sensor_amplitudes": [
+            0.41084135825182055,
+            0.7063246946120293,
+            0.8430065688977081,
+            0.7058147569354518,
+            0.45451680881993006,
+            0.2737596644926222,
+            0.19034073215304478,
+            0.20594882937388861
+          ]
+        },
+        "medium": {
+          "tetrahedra": 31054,
+          "dofs": 64687,
+          "stored_solution_size": 64688,
+          "min_element_quality": 0.2049,
+          "mesh_s": 0.436291,
+          "solve_s": 2.669184,
+          "evaluate_and_export_s": 0.093896,
+          "pipe_trace_max_m": 0.0,
+          "darcy_checks": {
+            "gravity_conversion_m_s2": 9.81,
+            "mobility_relative_l1_error": 1.9367642e-16,
+            "storage_relative_l1_error": 0.0,
+            "normalized_weak_mass_residual": 9.1954266e-17
+          },
+          "boundary_checks": {
+            "bottom_abs_m": 2.9011278969452584e-22,
+            "x_roller_normal_abs_m": 1.5824867372771037e-22,
+            "y_roller_normal_abs_m": 1.0443613175801857e-23,
+            "mudline_max_abs_q_error": 6.195065037489469e-05
+          },
+          "sensor_relative_l2": 0.06790365532039999,
+          "predicted_sensor_amplitudes": [
+            0.41147379298453485,
+            0.7076102360454379,
+            0.8425190187184308,
+            0.7073989921902993,
+            0.4541379783308576,
+            0.2741313959876206,
+            0.19042729829074717,
+            0.20566242578254684
+          ]
+        },
+        "fine": {
+          "tetrahedra": 69302,
+          "dofs": 141833,
+          "stored_solution_size": 141834,
+          "min_element_quality": 0.2123,
+          "mesh_s": 0.717283,
+          "solve_s": 6.037688,
+          "evaluate_and_export_s": 0.114225,
+          "pipe_trace_max_m": 0.0,
+          "darcy_checks": {
+            "gravity_conversion_m_s2": 9.81,
+            "mobility_relative_l1_error": 1.9404206e-16,
+            "storage_relative_l1_error": 0.0,
+            "normalized_weak_mass_residual": 4.1682486e-16
+          },
+          "boundary_checks": {
+            "bottom_abs_m": 4.342764775555586e-22,
+            "x_roller_normal_abs_m": 4.304753692041569e-22,
+            "y_roller_normal_abs_m": 2.023975925585842e-23,
+            "mudline_max_abs_q_error": 2.1752582519305837e-05
+          },
+          "sensor_relative_l2": 0.07175126320678366,
+          "predicted_sensor_amplitudes": [
+            0.41228687921037444,
+            0.7114644392435834,
+            0.8488235881564751,
+            0.7105252156728229,
+            0.4536532497509773,
+            0.2711048272513279,
+            0.18708395990619978,
+            0.20345639477427976
+          ]
+        }
+      },
+      "relative_l2": {
+        "coarse_to_medium": {
+          "q": 0.008296405773381069,
+          "displacement": 0.028789642829127833,
+          "qw": 0.002587489931994222,
+          "F": 0.0015223454591221182
+        },
+        "medium_to_fine": {
+          "q": 0.004519971204909759,
+          "displacement": 0.017709309367919007,
+          "qw": 0.0073262449182376396,
+          "F": 0.008680107177408927
+        }
+      },
+      "gci": {
+        "q": {
+          "r_cm": 1.248318125592348,
+          "r_mf": 1.3068008446351906,
+          "difference_alignment": 0.08920720376858143,
+          "apparent_norm_order": 3.2897528657652466,
+          "observed_medium": 0.00965263470920854,
+          "observed_fine": 0.004002604266989667,
+          "assumed_order": 1,
+          "nominal_medium": 0.04176298927832238,
+          "nominal_fine": 0.018415738108072788
+        },
+        "displacement": {
+          "r_cm": 1.248318125592348,
+          "r_mf": 1.3068008446351906,
+          "difference_alignment": 0.41521915689143396,
+          "apparent_norm_order": 2.7347031705775504,
+          "observed_medium": 0.04314520178633104,
+          "observed_fine": 0.020521003504989026,
+          "assumed_order": 1,
+          "nominal_medium": 0.14492318452615913,
+          "nominal_fine": 0.072153115276527
+        },
+        "qw": {
+          "r_cm": 1.248318125592348,
+          "r_mf": 1.3068008446351906,
+          "difference_alignment": 0.10854152095903934,
+          "apparent_norm_order": null,
+          "observed_medium": null,
+          "observed_fine": null,
+          "assumed_order": 1,
+          "nominal_medium": 0.013025075826733956,
+          "nominal_fine": 0.029849351160315
+        },
+        "F": {
+          "r_cm": 1.248318125592348,
+          "r_mf": 1.3068008446351906,
+          "difference_alignment": -0.12515494590560397,
+          "apparent_norm_order": null,
+          "observed_medium": null,
+          "observed_fine": null,
+          "assumed_order": 1,
+          "nominal_medium": 0.00766328200715642,
+          "nominal_fine": 0.03536539798207788
+        }
+      },
+      "pressure_2pct_pass": true
+    },
+    "Trench3D_ID_Oblique": {
+      "tiers": {
+        "coarse": {
+          "tetrahedra": 16509,
+          "dofs": 34964,
+          "stored_solution_size": 34965,
+          "min_element_quality": 0.2287,
+          "mesh_s": 0.296309,
+          "solve_s": 1.520295,
+          "evaluate_and_export_s": 0.063837,
+          "pipe_trace_max_m": 0.0,
+          "darcy_checks": {
+            "gravity_conversion_m_s2": 9.81,
+            "mobility_relative_l1_error": 2.089372e-16,
+            "storage_relative_l1_error": 0.0,
+            "normalized_weak_mass_residual": 7.9291708e-16
+          },
+          "boundary_checks": {
+            "bottom_abs_m": 6.540003387575339e-22,
+            "x_roller_normal_abs_m": 1.8988382741996804e-22,
+            "y_roller_normal_abs_m": 7.23858234356167e-23,
+            "mudline_max_abs_q_error": 5.393065434975658e-05
+          }
+        },
+        "medium": {
+          "tetrahedra": 32266,
+          "dofs": 66743,
+          "stored_solution_size": 66744,
+          "min_element_quality": 0.2428,
+          "mesh_s": 0.420621,
+          "solve_s": 2.532257,
+          "evaluate_and_export_s": 0.083852,
+          "pipe_trace_max_m": 0.0,
+          "darcy_checks": {
+            "gravity_conversion_m_s2": 9.81,
+            "mobility_relative_l1_error": 2.0896075e-16,
+            "storage_relative_l1_error": 0.0,
+            "normalized_weak_mass_residual": 1.3242601e-15
+          },
+          "boundary_checks": {
+            "bottom_abs_m": 4.538314375298363e-22,
+            "x_roller_normal_abs_m": 1.8504281743763312e-22,
+            "y_roller_normal_abs_m": 6.446406721096907e-23,
+            "mudline_max_abs_q_error": 1.8437711039040075e-05
+          }
+        },
+        "fine": {
+          "tetrahedra": 71220,
+          "dofs": 145006,
+          "stored_solution_size": 145007,
+          "min_element_quality": 0.2013,
+          "mesh_s": 0.730385,
+          "solve_s": 6.23893,
+          "evaluate_and_export_s": 0.124999,
+          "pipe_trace_max_m": 0.0,
+          "darcy_checks": {
+            "gravity_conversion_m_s2": 9.81,
+            "mobility_relative_l1_error": 2.0866591e-16,
+            "storage_relative_l1_error": 0.0,
+            "normalized_weak_mass_residual": 7.6301868e-16
+          },
+          "boundary_checks": {
+            "bottom_abs_m": 5.779544195145698e-22,
+            "x_roller_normal_abs_m": 5.779544195145698e-22,
+            "y_roller_normal_abs_m": 3.812415223818562e-23,
+            "mudline_max_abs_q_error": 6.080744662330817e-06
+          }
+        }
+      },
+      "relative_l2": {
+        "coarse_to_medium": {
+          "q": 0.003693799411455325,
+          "displacement": 0.02125509488490242,
+          "qw": 0.000701206785896007,
+          "F": 0.001561617048488941
+        },
+        "medium_to_fine": {
+          "q": 0.0023419609811293294,
+          "displacement": 0.013589585562923636,
+          "qw": 0.0029443927925259343,
+          "F": 0.014397460259106879
+        }
+      },
+      "gci": {
+        "q": {
+          "r_cm": 1.2502824083784891,
+          "r_mf": 1.3020238711938288,
+          "difference_alignment": 0.08715752462813323,
+          "apparent_norm_order": 2.578713060421377,
+          "observed_medium": 0.005927767671684609,
+          "observed_fine": 0.0030024822233908235,
+          "assumed_order": 1,
+          "nominal_medium": 0.01844815740040638,
+          "nominal_fine": 0.009692780954168095
+        },
+        "displacement": {
+          "r_cm": 1.2502824083784891,
+          "r_mf": 1.3020238711938288,
+          "difference_alignment": 0.2890288965403081,
+          "apparent_norm_order": 2.511722819331146,
+          "observed_medium": 0.03530756435040925,
+          "observed_fine": 0.01806359155716874,
+          "assumed_order": 1,
+          "nominal_medium": 0.10615555754901199,
+          "nominal_fine": 0.056243838894286836
+        },
+        "qw": {
+          "r_cm": 1.2502824083784891,
+          "r_mf": 1.3020238711938288,
+          "difference_alignment": 0.32543855069378824,
+          "apparent_norm_order": null,
+          "observed_medium": null,
+          "observed_fine": null,
+          "assumed_order": 1,
+          "nominal_medium": 0.003502077864955296,
+          "nominal_fine": 0.012186093026717753
+        },
+        "F": {
+          "r_cm": 1.2502824083784891,
+          "r_mf": 1.3020238711938288,
+          "difference_alignment": 0.7615360651807885,
+          "apparent_norm_order": null,
+          "observed_medium": null,
+          "observed_fine": null,
+          "assumed_order": 1,
+          "nominal_medium": 0.0077992749201103865,
+          "nominal_fine": 0.059587426824066626
+        }
+      },
+      "pressure_2pct_pass": true
+    },
+    "Trench3D_HardOOD_Oblique": {
+      "tiers": {
+        "coarse": {
+          "tetrahedra": 15560,
+          "dofs": 33280,
+          "stored_solution_size": 33281,
+          "min_element_quality": 0.2111,
+          "mesh_s": 0.221337,
+          "solve_s": 1.443486,
+          "evaluate_and_export_s": 0.060495,
+          "pipe_trace_max_m": 0.0,
+          "darcy_checks": {
+            "gravity_conversion_m_s2": 9.81,
+            "mobility_relative_l1_error": 1.8750683e-16,
+            "storage_relative_l1_error": 0.0,
+            "normalized_weak_mass_residual": 9.1852627e-16
+          },
+          "boundary_checks": {
+            "bottom_abs_m": 4.320371241064056e-22,
+            "x_roller_normal_abs_m": 1.283893129869133e-22,
+            "y_roller_normal_abs_m": 6.277567103831232e-23,
+            "mudline_max_abs_q_error": 4.5012131036958894e-05
+          }
+        },
+        "medium": {
+          "tetrahedra": 31154,
+          "dofs": 64978,
+          "stored_solution_size": 64979,
+          "min_element_quality": 0.2566,
+          "mesh_s": 0.460345,
+          "solve_s": 2.330098,
+          "evaluate_and_export_s": 0.079546,
+          "pipe_trace_max_m": 0.0,
+          "darcy_checks": {
+            "gravity_conversion_m_s2": 9.81,
+            "mobility_relative_l1_error": 1.8923146e-16,
+            "storage_relative_l1_error": 0.0,
+            "normalized_weak_mass_residual": 3.4943781e-15
+          },
+          "boundary_checks": {
+            "bottom_abs_m": 2.6971807211624435e-22,
+            "x_roller_normal_abs_m": 1.322458359267719e-22,
+            "y_roller_normal_abs_m": 3.2976748691904645e-23,
+            "mudline_max_abs_q_error": 1.499142496245385e-05
+          }
+        },
+        "fine": {
+          "tetrahedra": 69000,
+          "dofs": 141253,
+          "stored_solution_size": 141254,
+          "min_element_quality": 0.1773,
+          "mesh_s": 0.663495,
+          "solve_s": 5.649642,
+          "evaluate_and_export_s": 0.104936,
+          "pipe_trace_max_m": 0.0,
+          "darcy_checks": {
+            "gravity_conversion_m_s2": 9.81,
+            "mobility_relative_l1_error": 1.8958948e-16,
+            "storage_relative_l1_error": 0.0,
+            "normalized_weak_mass_residual": 1.6882384e-15
+          },
+          "boundary_checks": {
+            "bottom_abs_m": 2.713038505784681e-22,
+            "x_roller_normal_abs_m": 2.713038505784681e-22,
+            "y_roller_normal_abs_m": 2.1948987907667004e-23,
+            "mudline_max_abs_q_error": 5.116178350479899e-06
+          }
+        }
+      },
+      "relative_l2": {
+        "coarse_to_medium": {
+          "q": 0.025147246630611308,
+          "displacement": 0.02236400672480828,
+          "qw": 0.0007969795828670337,
+          "F": 0.0022744334007446807
+        },
+        "medium_to_fine": {
+          "q": 0.014048905658284252,
+          "displacement": 0.013648244747908373,
+          "qw": 0.003011126153881461,
+          "F": 0.019463571687418024
+        }
+      },
+      "gci": {
+        "q": {
+          "r_cm": 1.2603797230374798,
+          "r_mf": 1.303502169685632,
+          "difference_alignment": -0.030485155016415487,
+          "apparent_norm_order": null,
+          "observed_medium": null,
+          "observed_fine": null,
+          "assumed_order": 1,
+          "nominal_medium": 0.12072391014771694,
+          "nominal_fine": 0.05786163601744649
+        },
+        "displacement": {
+          "r_cm": 1.2603797230374798,
+          "r_mf": 1.303502169685632,
+          "difference_alignment": 0.30834452156445297,
+          "apparent_norm_order": 2.523284797097883,
+          "observed_medium": 0.03524976108888273,
+          "observed_fine": 0.01792218706285905,
+          "assumed_order": 1,
+          "nominal_medium": 0.1073624630977368,
+          "nominal_fine": 0.056211479320087104
+        },
+        "qw": {
+          "r_cm": 1.2603797230374798,
+          "r_mf": 1.303502169685632,
+          "difference_alignment": 0.4046763256071033,
+          "apparent_norm_order": null,
+          "observed_medium": null,
+          "observed_fine": null,
+          "assumed_order": 1,
+          "nominal_medium": 0.0038260447740025927,
+          "nominal_fine": 0.01240158413447419
+        },
+        "F": {
+          "r_cm": 1.2603797230374798,
+          "r_mf": 1.303502169685632,
+          "difference_alignment": 0.9599077531067698,
+          "apparent_norm_order": null,
+          "observed_medium": null,
+          "observed_fine": null,
+          "assumed_order": 1,
+          "nominal_medium": 0.010918829307309828,
+          "nominal_fine": 0.08016240751910615
+        }
+      },
+      "pressure_2pct_pass": true
+    },
+    "Sumer2006_Trench3D_Time": {
+      "tiers": {
+        "coarse": {
+          "tetrahedra": 16700,
+          "dofs": 51902,
+          "stored_solution_size": 51905,
+          "min_element_quality": 0.2176,
+          "mesh_s": 0.224037,
+          "solve_s": 15.208517,
+          "evaluate_and_export_s": 0.652774,
+          "pipe_trace_max_m": 0.0,
+          "darcy_checks": {
+            "gravity_conversion_m_s2": 9.81,
+            "mobility_relative_l1_error": 2.099619e-16,
+            "storage_relative_l1_error": 0.0,
+            "normalized_weak_mass_residual": 0.00088179456
+          },
+          "boundary_checks": {
+            "bottom_abs_m": 8.322060162667728e-22,
+            "x_roller_normal_abs_m": 6.245580459374537e-22,
+            "y_roller_normal_abs_m": 1.4097529147888722e-22,
+            "mudline_max_abs_q_error": 0.0007273797978890086
+          },
+          "minimum_G_over_G0": 0.6705593165364251,
+          "peak_upward_force_N": 8.843118635765581
+        },
+        "medium": {
+          "tetrahedra": 32148,
+          "dofs": 98708,
+          "stored_solution_size": 98711,
+          "min_element_quality": 0.1956,
+          "mesh_s": 0.40236,
+          "solve_s": 29.350096,
+          "evaluate_and_export_s": 0.952895,
+          "pipe_trace_max_m": 0.0,
+          "darcy_checks": {
+            "gravity_conversion_m_s2": 9.81,
+            "mobility_relative_l1_error": 2.0965488e-16,
+            "storage_relative_l1_error": 0.0,
+            "normalized_weak_mass_residual": 0.00084274842
+          },
+          "boundary_checks": {
+            "bottom_abs_m": 7.058660348254785e-22,
+            "x_roller_normal_abs_m": 2.990482555287358e-22,
+            "y_roller_normal_abs_m": 1.300787570274705e-22,
+            "mudline_max_abs_q_error": 0.0007245374665268908
+          },
+          "minimum_G_over_G0": 0.6684643502301097,
+          "peak_upward_force_N": 8.856433528457059
+        },
+        "fine": {
+          "tetrahedra": 71300,
+          "dofs": 216513,
+          "stored_solution_size": 216516,
+          "min_element_quality": 0.2019,
+          "mesh_s": 0.662611,
+          "solve_s": 69.121471,
+          "evaluate_and_export_s": 1.699738,
+          "pipe_trace_max_m": 0.0,
+          "darcy_checks": {
+            "gravity_conversion_m_s2": 9.81,
+            "mobility_relative_l1_error": 2.0922846e-16,
+            "storage_relative_l1_error": 0.0,
+            "normalized_weak_mass_residual": 0.00084063526
+          },
+          "boundary_checks": {
+            "bottom_abs_m": 1.1026982329342986e-21,
+            "x_roller_normal_abs_m": 1.1026982329342986e-21,
+            "y_roller_normal_abs_m": 1.1174453791801444e-22,
+            "mudline_max_abs_q_error": 0.0007228843630337212
+          },
+          "minimum_G_over_G0": 0.663519790827195,
+          "peak_upward_force_N": 8.988247240226347
+        }
+      },
+      "relative_l2": {
+        "coarse_to_medium": {
+          "q": 0.005330855343641124,
+          "displacement": 0.028957265924006628,
+          "qw": 0.0014214765237256833,
+          "F": 0.001910129328943534
+        },
+        "medium_to_fine": {
+          "q": 0.003074164267908816,
+          "displacement": 0.019256875684633787,
+          "qw": 0.004615572130054057,
+          "F": 0.014221984805506478
+        }
+      },
+      "gci": {
+        "q": {
+          "r_cm": 1.2439774166193696,
+          "r_mf": 1.3041028881620051,
+          "difference_alignment": 0.10796467386304537,
+          "apparent_norm_order": 3.1237763174059894,
+          "observed_medium": 0.006815155587449996,
+          "observed_fine": 0.002974305049219978,
+          "assumed_order": 1,
+          "nominal_medium": 0.02731223763200704,
+          "nominal_fine": 0.01263620137944527
+        },
+        "displacement": {
+          "r_cm": 1.2439774166193696,
+          "r_mf": 1.3041028881620051,
+          "difference_alignment": 0.42238333632195424,
+          "apparent_norm_order": 2.4672798948558508,
+          "observed_medium": 0.05071843827457617,
+          "observed_fine": 0.02601334403903153,
+          "assumed_order": 1,
+          "nominal_medium": 0.14836038067194865,
+          "nominal_fine": 0.07915444260091606
+        },
+        "qw": {
+          "r_cm": 1.2439774166193696,
+          "r_mf": 1.3041028881620051,
+          "difference_alignment": 0.443962031814919,
+          "apparent_norm_order": null,
+          "observed_medium": null,
+          "observed_fine": null,
+          "assumed_order": 1,
+          "nominal_medium": 0.007282828383371114,
+          "nominal_fine": 0.018972082762640504
+        },
+        "F": {
+          "r_cm": 1.2439774166193696,
+          "r_mf": 1.3041028881620051,
+          "difference_alignment": 0.6718546175271602,
+          "apparent_norm_order": null,
+          "observed_medium": null,
+          "observed_fine": null,
+          "assumed_order": 1,
+          "nominal_medium": 0.009786404390470373,
+          "nominal_fine": 0.058458770695438034
+        }
+      },
+      "pressure_2pct_pass": true
+    }
+  }
+}

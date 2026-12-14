@@ -1,0 +1,8 @@
+# Preserve the byte representation of archived inputs used by checksum tests.
+* -text
+*.sh text eol=lf
+*.py diff=python
+*.pt binary
+*.npz binary
+*.bin binary
+*.pdf binary

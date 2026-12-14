@@ -1,0 +1,32 @@
+{
+  "constant": 0.25,
+  "constant_loss": 4.262093790708769,
+  "theta": [
+    -1.1547189562170501,
+    0.4,
+    0.35
+  ],
+  "neuron_loss": 4.260258521047211,
+  "combo": {
+    "mode": "mixed",
+    "gain": "neuron",
+    "basis32": true,
+    "stride": 1,
+    "omega": 0.18,
+    "tolerance": 0.003,
+    "strong": ""
+  },
+  "precise": {
+    "mode": "mixed",
+    "gain": "neuron",
+    "basis32": true,
+    "stride": 1,
+    "omega": 0.18,
+    "tolerance": 0.0006,
+    "strong": ""
+  },
+  "selection": 12,
+  "validation_s": 0.08356780642274728,
+  "refined": 0.25,
+  "refined_loss": 4.262093742493422
+}

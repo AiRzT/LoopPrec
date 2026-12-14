@@ -1,0 +1,17 @@
+{
+  "zenodo_sha256": "24db1bb470a026e034760ef040a45a60c2ce0c6f7b03ba41df71c8ab0eaf5814",
+  "github_sha256": "62ddd8f7e523892040903e6d67270793302450e94bb1f86a3f7c0dba773a2f8f",
+  "zenodo_files": 175,
+  "github_files": 175,
+  "identical": 171,
+  "weights": 21,
+  "identical_weights": 21,
+  "journal": {
+    "supplement.pdf": "a900c6b4ff57d0217746f2afecc6b0999bf2c6b0c63c83e3082cd05dc5c587ee",
+    "fig3.xlsx": "fc467f25effccfd48e3c0bc56d8355911b6ede14beb733965eaf090a5329b9bf",
+    "fig4.xlsx": "399a882a2f852522ad5f5d6f78e4b2f8e8b94c15f197d555176312a773a493f2",
+    "fig5.xlsx": "12e1c5fd10533c5066a9a66e5d2cc56c8276b9e6eb1cccb6961d1ac811f6a8a5",
+    "fig6.xlsx": "61c15cf627efa5323cd05704def9c5de3ff4bcf5b994a5089bc93a012c5b5e52",
+    "fig7.xlsx": "502e7355def3784daa49a4d3fe272dfd074009ea4c7bcb8ea3463d6d85e9392e"
+  }
+}

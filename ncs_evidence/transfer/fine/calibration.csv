@@ -1,0 +1,16 @@
+kind,method,step,residual,passed,chosen
+elasticity,fg_jac,88,0.002940263856626479,True,False
+elasticity,fg_add,60,0.002885134060714041,True,False
+elasticity,fg_add1,54,0.0027541932470340814,True,False
+elasticity,fg_add4,44,0.002937093256324745,True,True
+elasticity,fg_net,49,0.0028652732861224645,True,False
+darcy,fg_jac,12,0.0027297018972593907,True,False
+darcy,fg_add,13,0.002057624099770664,True,False
+darcy,fg_add1,10,0.0028634435487416604,True,False
+darcy,fg_add4,10,0.00182334062460807,True,True
+darcy,fg_net,11,0.0018539942866989706,True,False
+thermoelasticity,fg_jac,72,0.0028738852190528905,True,False
+thermoelasticity,fg_add,56,0.002963502654194266,True,False
+thermoelasticity,fg_add1,46,0.0029779319630864214,True,False
+thermoelasticity,fg_add4,43,0.002878357027623658,True,True
+thermoelasticity,fg_net,51,0.002807046102376525,True,False

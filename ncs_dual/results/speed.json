@@ -1,0 +1,14 @@
+{
+  "single_lbr": {
+    "solve_ratio_reference_over_dual": 1.7391493224689036,
+    "stages_ratio_reference_over_dual": 1.639711972568085,
+    "stages_time_saved_pct": 39.013679430917406
+  },
+  "dual_amg": {
+    "solve_ratio_reference_over_dual": 0.7196396256714741,
+    "stages_ratio_reference_over_dual": 1.9404248411002134,
+    "stages_time_saved_pct": 48.46489393358808
+  },
+  "parallel_efficiency_solve": 0.8695746612344518,
+  "parallel_efficiency_stages": 0.8198559862840425
+}

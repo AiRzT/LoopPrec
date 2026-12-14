@@ -1,0 +1,13 @@
+# Python 3.12. For CUDA, install the appropriate PyTorch build first.
+-r requirements-plot.txt
+torch>=2.6
+pytest>=8
+threadpoolctl>=3
+psutil>=5
+pandas>=2.2
+pyamg>=5
+numba>=0.61
+openpyxl>=3
+requests>=2.31
+tqdm>=4
+gmsh>=4.11

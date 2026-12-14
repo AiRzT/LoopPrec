@@ -1,0 +1,457 @@
+{
+  "version": "precision_v2_20x12x40_bdf2_krylov",
+  "grid": {
+    "nz": 20,
+    "ny": 12,
+    "nx": 40,
+    "alpha_x": 2.9,
+    "alpha_z": 1.45,
+    "cut_sub": 4
+  },
+  "time_scheme": {
+    "method": "BDF2",
+    "steps_per_wave": 16,
+    "train_steps": 24,
+    "test_steps": 48
+  },
+  "params": {
+    "SinglePass-3D-4x (Freq)": 784242,
+    "Looped-MPM-3D-1x (Freq)": 585313,
+    "Autoregressive-3D-1x (Time)": 319694,
+    "SinglePass-Imp-3D-4x (Time)": 782918,
+    "DualLoop-MPM-3D-1x (Time)": 583457
+  },
+  "freq": {
+    "Freq_ID": {
+      "SinglePass-3D-4x": {
+        "k": 1,
+        "q_pct": 10.762884467840195,
+        "u_pct": 21.172067523002625,
+        "res_ratio": 0.6716470718383789,
+        "batch_seconds": 0.03672580001875758
+      },
+      "Looped-MPM-3D-K8": {
+        "k": 8,
+        "q_pct": 1.4990921132266521,
+        "u_pct": 3.2080113887786865,
+        "res_ratio": 0.04416079819202423,
+        "batch_seconds": 0.19093310000607744
+      },
+      "Looped-MPM-3D-K12": {
+        "k": 12,
+        "q_pct": 0.9414622560143471,
+        "u_pct": 2.766885422170162,
+        "res_ratio": 0.034176137298345566,
+        "batch_seconds": 0.2670570000191219
+      },
+      "Krylov-Looped-3D-K8": {
+        "k": 8,
+        "q_pct": 1.2331241741776466,
+        "u_pct": 3.046618029475212,
+        "res_ratio": 0.0394478365778923,
+        "batch_seconds": 0.0964621000457555
+      },
+      "Krylov-Looped-3D-K12": {
+        "k": 12,
+        "q_pct": 0.6724990904331207,
+        "u_pct": 2.3472465574741364,
+        "res_ratio": 0.028504233807325363,
+        "batch_seconds": 0.1277813999913633
+      },
+      "Krylov-Looped-3D-K16": {
+        "k": 16,
+        "q_pct": 0.4485166631639004,
+        "u_pct": 1.6333384439349174,
+        "res_ratio": 0.019655942916870117,
+        "batch_seconds": 0.1716636000201106
+      },
+      "Krylov-Looped-3D-K20": {
+        "k": 20,
+        "q_pct": 0.32360709737986326,
+        "u_pct": 1.1234159581363201,
+        "res_ratio": 0.012746836058795452,
+        "batch_seconds": 0.2046625000075437
+      }
+    },
+    "Freq_HardOOD": {
+      "SinglePass-3D-4x": {
+        "k": 1,
+        "q_pct": 15.716642141342163,
+        "u_pct": 24.835968017578125,
+        "res_ratio": 0.7084635496139526,
+        "batch_seconds": 0.01869759999681264
+      },
+      "Looped-MPM-3D-K8": {
+        "k": 8,
+        "q_pct": 4.627234861254692,
+        "u_pct": 3.9477113634347916,
+        "res_ratio": 0.060233138501644135,
+        "batch_seconds": 0.1302927000215277
+      },
+      "Looped-MPM-3D-K12": {
+        "k": 12,
+        "q_pct": 3.421098366379738,
+        "u_pct": 3.3768560737371445,
+        "res_ratio": 0.036503054201602936,
+        "batch_seconds": 0.20591620000777766
+      },
+      "Krylov-Looped-3D-K8": {
+        "k": 8,
+        "q_pct": 4.057479277253151,
+        "u_pct": 3.7567205727100372,
+        "res_ratio": 0.050381164997816086,
+        "batch_seconds": 0.09111420001136139
+      },
+      "Krylov-Looped-3D-K12": {
+        "k": 12,
+        "q_pct": 2.676442079246044,
+        "u_pct": 3.051692619919777,
+        "res_ratio": 0.028266247361898422,
+        "batch_seconds": 0.12885520001873374
+      },
+      "Krylov-Looped-3D-K16": {
+        "k": 16,
+        "q_pct": 1.7093293368816376,
+        "u_pct": 2.501433901488781,
+        "res_ratio": 0.020456068217754364,
+        "batch_seconds": 0.16582729999208823
+      },
+      "Krylov-Looped-3D-K20": {
+        "k": 20,
+        "q_pct": 0.9828268550336361,
+        "u_pct": 1.9810447469353676,
+        "res_ratio": 0.015758123248815536,
+        "batch_seconds": 0.20424399996409193
+      }
+    },
+    "Sun2019_Test10": {
+      "SinglePass-3D-4x": {
+        "k": 1,
+        "q_pct": 8.743321895599365,
+        "u_pct": 16.831012070178986,
+        "res_ratio": 0.6039919853210449,
+        "batch_seconds": 0.016492799972184002
+      },
+      "Looped-MPM-3D-K8": {
+        "k": 8,
+        "q_pct": 1.0453326627612114,
+        "u_pct": 3.5400696098804474,
+        "res_ratio": 0.04344742000102997,
+        "batch_seconds": 0.06669140001758933
+      },
+      "Looped-MPM-3D-K12": {
+        "k": 12,
+        "q_pct": 0.7992117665708065,
+        "u_pct": 3.10719758272171,
+        "res_ratio": 0.03634839132428169,
+        "batch_seconds": 0.08680209994781762
+      },
+      "Krylov-Looped-3D-K8": {
+        "k": 8,
+        "q_pct": 1.0494192130863667,
+        "u_pct": 3.191130608320236,
+        "res_ratio": 0.03952975943684578,
+        "batch_seconds": 0.056943300005514175
+      },
+      "Krylov-Looped-3D-K12": {
+        "k": 12,
+        "q_pct": 0.5956470035016537,
+        "u_pct": 2.171076647937298,
+        "res_ratio": 0.026226941496133804,
+        "batch_seconds": 0.05493599997134879
+      },
+      "Krylov-Looped-3D-K16": {
+        "k": 16,
+        "q_pct": 0.47858557663857937,
+        "u_pct": 1.2205698527395725,
+        "res_ratio": 0.016904687508940697,
+        "batch_seconds": 0.07120079995365813
+      },
+      "Krylov-Looped-3D-K20": {
+        "k": 20,
+        "q_pct": 0.27585607022047043,
+        "u_pct": 0.639998447149992,
+        "res_ratio": 0.010020091198384762,
+        "batch_seconds": 0.0867947000078857
+      }
+    },
+    "COMSOL_TrenchID": {
+      "SinglePass-3D-4x": {
+        "k": 1,
+        "q_pct": 8.519624173641205,
+        "u_pct": 19.679182767868042,
+        "res_ratio": 0.9411811828613281,
+        "batch_seconds": 0.0070933999959379435
+      },
+      "Looped-MPM-3D-K8": {
+        "k": 8,
+        "q_pct": 1.1394036933779716,
+        "u_pct": 2.7161410078406334,
+        "res_ratio": 0.050630901008844376,
+        "batch_seconds": 0.04759069997817278
+      },
+      "Looped-MPM-3D-K12": {
+        "k": 12,
+        "q_pct": 0.7451011333614588,
+        "u_pct": 2.3487513884902,
+        "res_ratio": 0.04325997456908226,
+        "batch_seconds": 0.06852579995756969
+      },
+      "Krylov-Looped-3D-K8": {
+        "k": 8,
+        "q_pct": 0.8162448182702065,
+        "u_pct": 2.4814309552311897,
+        "res_ratio": 0.04502308741211891,
+        "batch_seconds": 0.042039800027851015
+      },
+      "Krylov-Looped-3D-K12": {
+        "k": 12,
+        "q_pct": 0.4538150504231453,
+        "u_pct": 1.673446036875248,
+        "res_ratio": 0.03005184233188629,
+        "batch_seconds": 0.06139749998692423
+      },
+      "Krylov-Looped-3D-K16": {
+        "k": 16,
+        "q_pct": 0.3081900533288717,
+        "u_pct": 1.1464761570096016,
+        "res_ratio": 0.015608713962137699,
+        "batch_seconds": 0.06554689997574314
+      },
+      "Krylov-Looped-3D-K20": {
+        "k": 20,
+        "q_pct": 0.20126495510339737,
+        "u_pct": 0.8976412005722523,
+        "res_ratio": 0.010090827010571957,
+        "batch_seconds": 0.10638239997206256
+      }
+    },
+    "COMSOL_TrenchOOD": {
+      "SinglePass-3D-4x": {
+        "k": 1,
+        "q_pct": 12.63577938079834,
+        "u_pct": 19.29667890071869,
+        "res_ratio": 0.69317227602005,
+        "batch_seconds": 0.00814879999961704
+      },
+      "Looped-MPM-3D-K8": {
+        "k": 8,
+        "q_pct": 4.979539662599564,
+        "u_pct": 3.2861266285181046,
+        "res_ratio": 0.052896201610565186,
+        "batch_seconds": 0.045979499991517514
+      },
+      "Looped-MPM-3D-K12": {
+        "k": 12,
+        "q_pct": 3.7702877074480057,
+        "u_pct": 2.949857711791992,
+        "res_ratio": 0.034567687660455704,
+        "batch_seconds": 0.07369719998678192
+      },
+      "Krylov-Looped-3D-K8": {
+        "k": 8,
+        "q_pct": 4.916393756866455,
+        "u_pct": 3.3111702650785446,
+        "res_ratio": 0.05043569579720497,
+        "batch_seconds": 0.03588129999116063
+      },
+      "Krylov-Looped-3D-K12": {
+        "k": 12,
+        "q_pct": 3.256208449602127,
+        "u_pct": 2.821275219321251,
+        "res_ratio": 0.031529996544122696,
+        "batch_seconds": 0.050680699991062284
+      },
+      "Krylov-Looped-3D-K16": {
+        "k": 16,
+        "q_pct": 1.730773225426674,
+        "u_pct": 2.285771630704403,
+        "res_ratio": 0.021836474537849426,
+        "batch_seconds": 0.06949680001707748
+      },
+      "Krylov-Looped-3D-K20": {
+        "k": 20,
+        "q_pct": 0.7315864320844412,
+        "u_pct": 1.8691901117563248,
+        "res_ratio": 0.016951221972703934,
+        "batch_seconds": 0.09066220000386238
+      }
+    }
+  },
+  "time": {
+    "Time_ID": {
+      "Autoregressive-3D-1x": {
+        "q_full_pct": 36.816346645355225,
+        "q_extrap_pct": 41.89162254333496,
+        "u_full_pct": 39.53661322593689,
+        "mean_res_ratio": 1.0,
+        "mean_k_used": 1.0,
+        "rollout_seconds": 0.14436320000095293
+      },
+      "SinglePass-Imp-3D-4x": {
+        "q_full_pct": 82.699453830719,
+        "q_extrap_pct": 97.52066731452942,
+        "u_full_pct": 103.19230556488037,
+        "mean_res_ratio": 1.0628108146289985,
+        "mean_k_used": 1.0,
+        "rollout_seconds": 0.6225317999487743
+      },
+      "DualLoop-MPM-3D-K8": {
+        "q_full_pct": 0.607008021324873,
+        "q_extrap_pct": 0.6230242550373077,
+        "u_full_pct": 2.849683165550232,
+        "mean_res_ratio": 0.010696774154591063,
+        "mean_k_used": 8.0,
+        "rollout_seconds": 3.730111000011675
+      },
+      "Krylov-DualLoop-3D-K6": {
+        "q_full_pct": 0.7666880264878273,
+        "q_extrap_pct": 0.7857987657189369,
+        "u_full_pct": 3.0777841806411743,
+        "mean_res_ratio": 0.012198971691153323,
+        "mean_k_used": 6.0,
+        "rollout_seconds": 1.7843805000302382
+      },
+      "Krylov-DualLoop-3D-K8": {
+        "q_full_pct": 0.564808351919055,
+        "q_extrap_pct": 0.5800916347652674,
+        "u_full_pct": 2.7014952152967453,
+        "mean_res_ratio": 0.009697913890704513,
+        "mean_k_used": 8.0,
+        "rollout_seconds": 2.0884486000286415
+      },
+      "Krylov-DualLoop-3D-K12": {
+        "q_full_pct": 0.35543767735362053,
+        "q_extrap_pct": 0.36624912172555923,
+        "u_full_pct": 1.9009146839380264,
+        "mean_res_ratio": 0.006281313374832583,
+        "mean_k_used": 12.0,
+        "rollout_seconds": 3.0910178999765776
+      },
+      "Krylov-DualLoop-3D-K16": {
+        "q_full_pct": 0.21820380352437496,
+        "q_extrap_pct": 0.22423979826271534,
+        "u_full_pct": 1.1250801384449005,
+        "mean_res_ratio": 0.003359210536776421,
+        "mean_k_used": 16.0,
+        "rollout_seconds": 3.898458599986043
+      }
+    },
+    "Time_HardOOD": {
+      "Autoregressive-3D-1x": {
+        "q_full_pct": 44.148534536361694,
+        "q_extrap_pct": 49.788326025009155,
+        "u_full_pct": 40.33106565475464,
+        "mean_res_ratio": 1.0,
+        "mean_k_used": 1.0,
+        "rollout_seconds": 0.12687119998736307
+      },
+      "SinglePass-Imp-3D-4x": {
+        "q_full_pct": 101.05129480361938,
+        "q_extrap_pct": 119.24428939819336,
+        "u_full_pct": 120.54026126861572,
+        "mean_res_ratio": 1.0903238579630852,
+        "mean_k_used": 1.0,
+        "rollout_seconds": 0.6205160000245087
+      },
+      "DualLoop-MPM-3D-K8": {
+        "q_full_pct": 1.133727841079235,
+        "q_extrap_pct": 1.1711318045854568,
+        "u_full_pct": 2.9650866985321045,
+        "mean_res_ratio": 0.009534140864464765,
+        "mean_k_used": 8.0,
+        "rollout_seconds": 3.0011397000052966
+      },
+      "Krylov-DualLoop-3D-K6": {
+        "q_full_pct": 1.5376652590930462,
+        "q_extrap_pct": 1.601429283618927,
+        "u_full_pct": 3.1950153410434723,
+        "mean_res_ratio": 0.012322797537005195,
+        "mean_k_used": 6.0,
+        "rollout_seconds": 1.673113899945747
+      },
+      "Krylov-DualLoop-3D-K8": {
+        "q_full_pct": 0.9177392348647118,
+        "q_extrap_pct": 0.947419460862875,
+        "u_full_pct": 2.8442593291401863,
+        "mean_res_ratio": 0.00870959302604509,
+        "mean_k_used": 8.0,
+        "rollout_seconds": 2.097236699948553
+      },
+      "Krylov-DualLoop-3D-K12": {
+        "q_full_pct": 0.4692505579441786,
+        "q_extrap_pct": 0.48280656337738037,
+        "u_full_pct": 2.26772204041481,
+        "mean_res_ratio": 0.006484443777784084,
+        "mean_k_used": 12.0,
+        "rollout_seconds": 3.0459579000016674
+      },
+      "Krylov-DualLoop-3D-K16": {
+        "q_full_pct": 0.35077757202088833,
+        "q_extrap_pct": 0.36669590044766665,
+        "u_full_pct": 1.3550544157624245,
+        "mean_res_ratio": 0.0038020620074045532,
+        "mean_k_used": 16.0,
+        "rollout_seconds": 3.9528510000091046
+      }
+    },
+    "COMSOL_SumerTime": {
+      "Autoregressive-3D-1x": {
+        "q_full_pct": 34.971684217453,
+        "q_extrap_pct": 38.43376934528351,
+        "u_full_pct": 34.42493379116058,
+        "mean_res_ratio": 1.0,
+        "mean_k_used": 1.0,
+        "rollout_seconds": 0.1368600000278093
+      },
+      "SinglePass-Imp-3D-4x": {
+        "q_full_pct": 98.4333872795105,
+        "q_extrap_pct": 118.03075075149536,
+        "u_full_pct": 96.73298597335815,
+        "mean_res_ratio": 1.084694679826498,
+        "mean_k_used": 1.0,
+        "rollout_seconds": 0.4621808999800123
+      },
+      "DualLoop-MPM-3D-K8": {
+        "q_full_pct": 0.4564456641674042,
+        "q_extrap_pct": 0.4546449054032564,
+        "u_full_pct": 2.632688358426094,
+        "mean_res_ratio": 0.010991225465356061,
+        "mean_k_used": 8.0,
+        "rollout_seconds": 2.2234243000275455
+      },
+      "Krylov-DualLoop-3D-K6": {
+        "q_full_pct": 0.6266975775361061,
+        "q_extrap_pct": 0.6382302846759558,
+        "u_full_pct": 2.790219336748123,
+        "mean_res_ratio": 0.01168320098076947,
+        "mean_k_used": 6.0,
+        "rollout_seconds": 1.4600580999976955
+      },
+      "Krylov-DualLoop-3D-K8": {
+        "q_full_pct": 0.42906138114631176,
+        "q_extrap_pct": 0.42978632263839245,
+        "u_full_pct": 2.570515498518944,
+        "mean_res_ratio": 0.010467808489920571,
+        "mean_k_used": 8.0,
+        "rollout_seconds": 1.690500799973961
+      },
+      "Krylov-DualLoop-3D-K12": {
+        "q_full_pct": 0.2733097644522786,
+        "q_extrap_pct": 0.28332313522696495,
+        "u_full_pct": 1.625351421535015,
+        "mean_res_ratio": 0.005629679134775263,
+        "mean_k_used": 12.0,
+        "rollout_seconds": 2.5082033000071533
+      },
+      "Krylov-DualLoop-3D-K16": {
+        "q_full_pct": 0.18948557553812861,
+        "q_extrap_pct": 0.19290514755994081,
+        "u_full_pct": 0.981858279556036,
+        "mean_res_ratio": 0.0029432362061925232,
+        "mean_k_used": 16.0,
+        "rollout_seconds": 3.3211921000038274
+      }
+    }
+  }
+}

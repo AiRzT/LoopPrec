@@ -1,0 +1,71 @@
+{
+  "overall_audit_pass": true,
+  "authentic_comsol_64_log": true,
+  "has_timing_rows": true,
+  "sun2019_test10_8sensor_audit": {
+    "comsol_coarse_vs_measured_pct": 6.802957606963246,
+    "comsol_medium_vs_measured_pct": 6.7903655850949125,
+    "comsol_fine_vs_measured_pct": 7.175126350305454,
+    "stretched_mpm_vs_measured_pct": 8.173120260737834,
+    "stretched_mpm_vs_comsol_fine_8sensor_pct": 4.454012721450485
+  },
+  "cases": {
+    "Sun2019_Test10": {
+      "coarse_to_medium_q_pct": 0.8297365261321499,
+      "medium_to_fine_q_pct": 0.4520002314679472,
+      "coarse_to_medium_qw_pct": 0.2588650928548664,
+      "medium_to_fine_qw_pct": 0.7356132914707003,
+      "top_q_max_err": 2.1752582519305837e-05,
+      "bot_disp_max_err": 1.0145166354107287e-17,
+      "side_x_u_max": 1.0056368368151384e-17,
+      "side_y_v_max": 4.728225801534393e-19,
+      "side_x_w_free_max": 0.13374406916138135,
+      "mpm_vs_comsol_fine_q_pct": 1.5735650827127234,
+      "mpm_vs_comsol_fine_disp_pct": 2.90913245980806,
+      "mesh_ok": true,
+      "bc_ok": true
+    },
+    "Trench3D_ID_Oblique": {
+      "coarse_to_medium_q_pct": 0.36925322278986195,
+      "medium_to_fine_q_pct": 0.23411056312525086,
+      "coarse_to_medium_qw_pct": 0.07011484968881426,
+      "medium_to_fine_qw_pct": 0.2942863700126532,
+      "top_q_max_err": 6.080744662330817e-06,
+      "bot_disp_max_err": 1.0089053917562871e-17,
+      "side_x_u_max": 1.0089053917562871e-17,
+      "side_y_v_max": 6.655137749712e-19,
+      "side_x_w_free_max": 0.1328823672373723,
+      "mpm_vs_comsol_fine_q_pct": 1.0213229713652061,
+      "mpm_vs_comsol_fine_disp_pct": 2.576425206768069,
+      "mesh_ok": true,
+      "bc_ok": true
+    },
+    "Trench3D_HardOOD_Oblique": {
+      "coarse_to_medium_q_pct": 2.5115842005396685,
+      "medium_to_fine_q_pct": 1.403837053357376,
+      "coarse_to_medium_qw_pct": 0.07968936962279519,
+      "medium_to_fine_qw_pct": 0.30095886970095403,
+      "top_q_max_err": 5.116178350479899e-06,
+      "bot_disp_max_err": 5.801145410537172e-18,
+      "side_x_u_max": 5.801145410537172e-18,
+      "side_y_v_max": 4.693234917050003e-19,
+      "side_x_w_free_max": 0.14094240525425977,
+      "mpm_vs_comsol_fine_q_pct": 4.803004711758134,
+      "mpm_vs_comsol_fine_disp_pct": 2.3467289262018,
+      "mesh_ok": true,
+      "bc_ok": true
+    },
+    "Sumer2006_Trench3D_Time": {
+      "coarse_to_medium_q_pct": 0.532922572570597,
+      "medium_to_fine_q_pct": 0.3073327838259622,
+      "coarse_to_medium_fz_pct": 0.16904951328732826,
+      "medium_to_fine_fz_pct": 1.3866559013216724,
+      "comsol_fine_min_g": 0.663519790827195,
+      "mpm_min_g": 0.6740589141845703,
+      "bot_disp_max_err": 1.2203257717559815e-17,
+      "mpm_vs_comsol_fine_q_pct": 8.99340199728574,
+      "mpm_vs_comsol_fine_disp_pct": 5.500947817970217,
+      "mesh_ok": true
+    }
+  }
+}

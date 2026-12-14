@@ -1,0 +1,190 @@
+{
+  "case": "Trench3D_ID_Oblique",
+  "norms": "100 * complex L2(candidate - reference) / L2(reference). Second field is reference. Joint displacement and joint x,z pressure force.",
+  "lbr_dof": 103050746,
+  "lbr_sha256": "436223044176eba5236c933ca85ea83de4057766e7a00e24439bc026dd91c6fd",
+  "comsol_fine_dof": 145006,
+  "soil_samples": 6048,
+  "ring_samples": 576,
+  "radius_m": 0.050100000000000006,
+  "ring_zero_support": 18,
+  "ring_max_zero_weight": 0.010023732672419716,
+  "fem_fields": {
+    "fem3": {
+      "file": "L3.npy",
+      "sha256": "d0acf34c492289029a5344ba5eb1aeb0c6ef9a8e691a825aad27c6f0e39e4a8e",
+      "nodes": 429520,
+      "elements": 409600
+    },
+    "fem4": {
+      "file": "L4.npy",
+      "sha256": "7843a64c1cdf32fdcd5eaa4f9f3de62de4d7c462ed82d426e4585a134e2e9251",
+      "nodes": 3356064,
+      "elements": 3276800
+    },
+    "fem5": {
+      "file": "L5.npy",
+      "sha256": "f68102015e68eb281180f8701093c750f357ff7085acbfacb9d9ec1f4498cbd8",
+      "nodes": 26530624,
+      "elements": 26214400
+    }
+  },
+  "fixed_samples_percent": {
+    "lbr_vs_comsol": {
+      "displacement": 1.7009492267309716,
+      "pressure": 1.204898738509429,
+      "wall_pressure": 3.0511462766186797,
+      "pressure_force_xz": 5.645240588333994,
+      "wall_pressure_no_lbr_zero_support": 2.9982684298799547
+    },
+    "lbr_vs_fem3": {
+      "displacement": 0.47094932051434846,
+      "pressure": 1.1254960876805151,
+      "wall_pressure": 2.9807903620192198,
+      "pressure_force_xz": 5.304220768859967,
+      "wall_pressure_no_lbr_zero_support": 2.92811404553407
+    },
+    "fem3_vs_comsol": {
+      "displacement": 1.588080869611363,
+      "pressure": 0.14208699844871675,
+      "wall_pressure": 0.13638804733717574,
+      "pressure_force_xz": 0.6342651427998862,
+      "wall_pressure_no_lbr_zero_support": 0.13612436689226518
+    },
+    "lbr_vs_fem4": {
+      "displacement": 0.46105986032729246,
+      "pressure": 1.1173919823907303,
+      "wall_pressure": 2.9718616926477357,
+      "pressure_force_xz": 5.243681322430516,
+      "wall_pressure_no_lbr_zero_support": 2.919529302073147
+    },
+    "fem4_vs_comsol": {
+      "displacement": 1.6320877620955532,
+      "pressure": 0.14754288223292067,
+      "wall_pressure": 0.1610135128029268,
+      "pressure_force_xz": 0.7685904147868666,
+      "wall_pressure_no_lbr_zero_support": 0.1604648268045489
+    },
+    "fem3_vs_fem4": {
+      "displacement": 0.06111359713935053,
+      "pressure": 0.04041313387791437,
+      "wall_pressure": 0.027728663349537212,
+      "pressure_force_xz": 0.13438916520258287,
+      "wall_pressure_no_lbr_zero_support": 0.027502880195163944
+    },
+    "lbr_vs_fem5": {
+      "displacement": 0.45994566916449214,
+      "pressure": 1.1153387913598058,
+      "wall_pressure": 2.969011803820946,
+      "pressure_force_xz": 5.228130972729075,
+      "wall_pressure_no_lbr_zero_support": 2.916752918389545
+    },
+    "fem5_vs_comsol": {
+      "displacement": 1.6436403888759414,
+      "pressure": 0.15046130816946582,
+      "wall_pressure": 0.1670865941695894,
+      "pressure_force_xz": 0.8001412566017551,
+      "wall_pressure_no_lbr_zero_support": 0.16645540239653503
+    },
+    "fem4_vs_fem5": {
+      "displacement": 0.014941179987582017,
+      "pressure": 0.009792410614890825,
+      "wall_pressure": 0.006860325320390671,
+      "pressure_force_xz": 0.03193746097247809,
+      "wall_pressure_no_lbr_zero_support": 0.006794882926512005
+    }
+  },
+  "lumped_nodal_percent": {
+    "lbr_vs_fem3": {
+      "soil": {
+        "points": 429520,
+        "lumped_volume_m3": 2.2177903545283617,
+        "displacement": 0.3558036845634989,
+        "pressure": 0.8377983548319012
+      },
+      "within_5cm": {
+        "points": 32435,
+        "lumped_volume_m3": 0.02882964680135604,
+        "displacement": 1.0484913287783064,
+        "pressure": 2.4213413053204635
+      },
+      "within_5cm_no_zero_support": {
+        "points": 32110,
+        "lumped_volume_m3": 0.028725450422800017,
+        "displacement": 1.0484858892408178,
+        "pressure": 2.4136194336189827
+      },
+      "max_zero_support_weight": 0.029551342737149402
+    },
+    "lbr_vs_fem4": {
+      "soil": {
+        "points": 3356064,
+        "lumped_volume_m3": 2.2177790065291356,
+        "displacement": 0.34953104738418184,
+        "pressure": 0.8248039806611299
+      },
+      "within_5cm": {
+        "points": 248196,
+        "lumped_volume_m3": 0.028048310622356448,
+        "displacement": 0.999906510700291,
+        "pressure": 2.4161421478029586
+      },
+      "within_5cm_no_zero_support": {
+        "points": 247164,
+        "lumped_volume_m3": 0.028008330797477585,
+        "displacement": 0.9999034856371078,
+        "pressure": 2.4101571295580744
+      },
+      "max_zero_support_weight": 0.03356072418589837
+    },
+    "fem3_vs_fem4": {
+      "soil": {
+        "points": 3356064,
+        "lumped_volume_m3": 2.2177790065291356,
+        "displacement": 0.06380944953369334,
+        "pressure": 0.057643450945070236
+      },
+      "within_5cm": {
+        "points": 248196,
+        "lumped_volume_m3": 0.028048310622356448,
+        "displacement": 0.41608743327645853,
+        "pressure": 0.02439296397938954
+      }
+    },
+    "lbr_vs_fem5": {
+      "soil": {
+        "points": 26530624,
+        "lumped_volume_m3": 2.217776168247201,
+        "displacement": 0.34832954098413366,
+        "pressure": 0.8216850750910576
+      },
+      "within_5cm": {
+        "points": 1952172,
+        "lumped_volume_m3": 0.02825396569240433,
+        "displacement": 1.0013893262506595,
+        "pressure": 2.405712430319915
+      },
+      "within_5cm_no_zero_support": {
+        "points": 1948060,
+        "lumped_volume_m3": 0.028232265856047326,
+        "displacement": 1.0013879785119846,
+        "pressure": 2.4022983002122995
+      },
+      "max_zero_support_weight": 0.03356072418589837
+    },
+    "fem4_vs_fem5": {
+      "soil": {
+        "points": 26530624,
+        "lumped_volume_m3": 2.217776168247201,
+        "displacement": 0.01599765858148012,
+        "pressure": 0.014642468861087419
+      },
+      "within_5cm": {
+        "points": 1952172,
+        "lumped_volume_m3": 0.02825396569240433,
+        "displacement": 0.10727515846885335,
+        "pressure": 0.006412126995762047
+      }
+    }
+  }
+}

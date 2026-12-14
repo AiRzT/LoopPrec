@@ -1,0 +1,21 @@
+{
+  "gpus": [
+    "NVIDIA GeForce RTX 5090",
+    "NVIDIA GeForce RTX 5090"
+  ],
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "weights": "94e47670bc99667f66afd688cb2033f09278571f73343db8551facab948e9a5f",
+  "names": [
+    "sun",
+    "14a",
+    "14b",
+    "14c",
+    "18c"
+  ],
+  "seed": 20261212,
+  "restart": 16,
+  "scale": 4,
+  "cap": 8000,
+  "tol": 1e-08
+}

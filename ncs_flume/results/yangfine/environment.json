@@ -1,0 +1,39 @@
+{
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "gpus": [
+    "NVIDIA GeForce RTX 5090",
+    "NVIDIA GeForce RTX 5090"
+  ],
+  "checkpoint_sha256": "94e47670bc99667f66afd688cb2033f09278571f73343db8551facab948e9a5f",
+  "grid": [
+    80,
+    12,
+    40
+  ],
+  "restart": 16,
+  "tol": 1e-08,
+  "cap": 4000,
+  "frequency_matrices": 9,
+  "loads": 45,
+  "case": "Yang first 45 tests",
+  "geometry": {
+    "lx": 4.0,
+    "ly": 1.0,
+    "hs": 0.6,
+    "water_depth": 0.6,
+    "pipe_radius": 0.0,
+    "nx_node": 80,
+    "ny_node": 12,
+    "nz_node": 40,
+    "alpha_x": 1e-06,
+    "alpha_z": 1.45,
+    "n_sub": 2,
+    "cut_sub": 4,
+    "shear_modulus": 10000000.0,
+    "poisson": 0.3,
+    "gamma_w": 9810.0,
+    "storage": 3.002950172175348e-08,
+    "penalty_factor": 160.0
+  }
+}

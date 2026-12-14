@@ -1,0 +1,44 @@
+{
+  "case": "Trench3D_ID_Oblique",
+  "lbr_dof": 103050746,
+  "lbr_sha256": "436223044176eba5236c933ca85ea83de4057766e7a00e24439bc026dd91c6fd",
+  "soil_points": 6048,
+  "ring_points": 576,
+  "radius_m": 0.050100000000000006,
+  "relative_L2_percent": {
+    "coarse": {
+      "comsol_dof": 34964,
+      "displacement": 4.275903344967467,
+      "pressure": 1.4143556436569806,
+      "wall_pressure": 3.2208330698784455,
+      "pressure_force_xz": 6.634536962880163
+    },
+    "medium": {
+      "comsol_dof": 66743,
+      "displacement": 2.712381358274898,
+      "pressure": 1.3026330564480113,
+      "wall_pressure": 3.1947770925830676,
+      "pressure_force_xz": 6.492656652243083
+    },
+    "fine": {
+      "comsol_dof": 145006,
+      "displacement": 1.7009492267309718,
+      "pressure": 1.2048987385094285,
+      "wall_pressure": 3.05114627661868,
+      "pressure_force_xz": 5.6452405883340075
+    }
+  },
+  "comsol_medium_vs_fine_percent": {
+    "displacement": 1.3589585562923636,
+    "pressure": 0.23419609811293285,
+    "wall_pressure": 0.29443927925259344,
+    "pressure_force_xz": 1.439746025910688
+  },
+  "stencil_check": {
+    "soil_touched": 0,
+    "ring_touched": 18,
+    "max_weight": 0.010023732672419718,
+    "unaffected_ring_points": 558,
+    "fine_pressure_percent_unaffected_ring": 2.9982684298799542
+  }
+}

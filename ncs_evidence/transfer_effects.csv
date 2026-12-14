@@ -1,0 +1,13 @@
+outcome,kind,n,JJJ_over_JNJ,wins
+step,all,36,1.3205128205128205,31
+step,darcy,12,1.3333333333333333,12
+step,elasticity,12,1.3003978779840848,9
+step,thermoelasticity,12,1.410012285012285,10
+time_s,all,36,0.102546337726658,0
+time_s,darcy,12,0.027554460639313216,0
+time_s,elasticity,12,0.10665353241265493,0
+time_s,thermoelasticity,12,0.17754965129566908,0
+by_20_worst_pct,all,36,6.507925290522543,30
+by_20_worst_pct,darcy,12,296.0807744480143,11
+by_20_worst_pct,elasticity,12,2.4392298772613117,9
+by_20_worst_pct,thermoelasticity,12,2.841727150054555,10

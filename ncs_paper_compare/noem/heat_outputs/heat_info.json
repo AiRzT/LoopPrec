@@ -1,0 +1,11 @@
+{
+  "numpy": "2.1.3",
+  "torch": "2.12.0+cpu",
+  "gmsh": "4.15.2",
+  "scipy": "1.15.3",
+  "weights": "56a45740b54d9410da0c4a0e37d84a98a95095826f9fa1be46b10914089b9420",
+  "model_read_s": 0.006709199980832636,
+  "shared_gram_setup_s": 1.1893367000157014,
+  "check_gradient_rel": 2.447535223382147e-07,
+  "check_hessian_rel": 3.6394956737240136e-07
+}

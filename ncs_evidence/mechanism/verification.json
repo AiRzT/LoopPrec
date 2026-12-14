@@ -1,0 +1,42 @@
+{
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "torch": "2.12.0"
+  },
+  "one_step": {
+    "directions": 1152,
+    "common_steps": 4608,
+    "linearity": 96,
+    "old_replays": 384,
+    "maximum_gaps_pp": {
+      "gap_r_pp": 0.00010245659154151099,
+      "gap_e_pp": 8.03356129708277e-06
+    },
+    "maximum_defects": {
+      "zero_norm": 0.0,
+      "real_linearity_defect": 1.4994592371879787e-07,
+      "split_defect": 2.107084968853501e-07,
+      "skip_defect": 5.732342187895048e-08,
+      "independent_matvec_gap": 5.412606959172439e-16,
+      "ref_ru": 2.2701481556641462e-06,
+      "ref_rq": 7.013302716747054e-08
+    },
+    "after_one_jacobi": {
+      "phase_defect": 0.274611191880765,
+      "q_to_u_fraction": 0.08563627029603446,
+      "u_to_q_fraction": 0.6332601721951633
+    }
+  },
+  "fgmres": {
+    "records": 264,
+    "passed": 240,
+    "max_integration_gap": 7.420279668490792e-16,
+    "old_loop_steps_equal": 24,
+    "max_step_gap": 0
+  },
+  "fixed_budget": 120,
+  "input_count": 93
+}
